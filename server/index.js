@@ -7,7 +7,7 @@ const app = express();
 const PORT = process.env.PORT || 8000;
 
 app.get("/", async (req, res) => {
-  res.send("testing server here");
+  res.send("testing nyecloud server here");
 });
 
 app.listen(PORT, () => {
