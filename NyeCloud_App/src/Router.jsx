@@ -1,8 +1,10 @@
 import { createBrowserRouter } from "react-router-dom";
 import Mainlayout from "./layout/Mainlayout";
 import Home from "./page/Home";
-import Login from "./auth/Login";
-import Register from "./auth/RegisterForm";
+import About from "./homeComponent/About";
+import Service from "./homeComponent/Service";
+import Contact from "./homeComponent/Contact";
+import Faq from "./homeComponent/Faq";
 
 export const router = createBrowserRouter([
   {
@@ -14,12 +16,20 @@ export const router = createBrowserRouter([
         element: <Home />,
       },
       {
-        path: "authLogin",
-        element: <Login />,
+        path: "about",
+        element: <About />,
       },
       {
-        path: "authRegister",
-        element: <Register />,
+        path: "service",
+        element: <Service />,
+      },
+      {
+        path: "contact",
+        element: <Contact />,
+      },
+      {
+        path: "faq",
+        element: <Faq />,
       },
     ],
   },

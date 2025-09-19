@@ -1,14 +1,16 @@
 import React from "react";
 import { Outlet } from "react-router-dom";
+import Nav from "../components/nav";
 
 const Mainlayout = () => {
   return (
     <>
-      {" "}
-      <div>
-        <h1 className="bg-red-600">Mainlayout</h1>
+      <div className="max-w-[1000px] mx-auto ">
+        <div>
+          <Nav />
+        </div>
+        <Outlet />
       </div>
-      <Outlet />
     </>
   );
 };
